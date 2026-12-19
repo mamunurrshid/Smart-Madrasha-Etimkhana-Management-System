@@ -3,10 +3,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madrasha</title>
+    <meta name="description" content="Madrasha student, teacher, exam, and attendance overview.">
+    <title>Madrasha Dashboard | Smart Madrasha Management</title>
+    <link rel="stylesheet" href="homePage.css">
+    <link rel="stylesheet" href="madrasha.css">
 </head>
 <body>
-    <h1>info of madrasha</h1>
-    <p>Madrasha</p>
+    <header class="header">
+        <h2>Smart Madrasha Management</h2>
+        <nav aria-label="Main navigation">
+            <a href="./index.html">Home</a>
+            <a href="./madrasha.html" aria-current="page">Madrasha</a>
+            <a href="./etimkhana.html">Etimkhana</a>
+        </nav>
+        <a class="header-login" href="./login.html">Login</a>
+        <a class="header-register" href="./register.html">Register</a>
+    </header>
+    <main class="main dashboard-main">
+        <section class="dashboard-intro" aria-labelledby="dashboard-title">
+            <div>
+                <span class="hero-label">Madrasha overview</span>
+                <h1 id="dashboard-title">Assalamu Alaikum</h1>
+                <p>A clear view of your students, teachers, exams, and daily attendance.</p>
+            </div>
+            <div class="academic-year">
+                <span>Academic year</span>
+                <strong>2026</strong>
+            </div>
+        </section>
+
+        <section class="summary-grid" aria-label="Madrasha summary">
+            <article class="summary-card">
+                <div>
+                    <p>Total students</p>
+                    <strong>248</strong>
+                    <span class="summary-note">Across 8 classes</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Teaching staff</p>
+                    <strong>18</strong>
+                    <span class="summary-note">16 teachers · 2 assistants</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Today's attendance</p>
+                    <strong>94.2%</strong>
+                    <span class="summary-note">234 of 248 students present</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Upcoming exams</p>
+                    <strong>3</strong>
+                    <span class="summary-note">Next: Annual examination</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="dashboard-grid" aria-label="Madrasha records">
+            <article class="dashboard-panel" id="students">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Learning community</span>
+                        <h2>Students</h2>
+                    </div>
+                    <a class="panel-link" href="#student-records">View student list <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="table-scroll" id="student-records">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Student</th>
+                                <th scope="col">Class</th>
+                                <th scope="col">Student ID</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="person-name">Abdullah Rahman</span></td>
+                                <td>Class 8</td>
+                                <td>MD-1024</td>
+                                <td><span class="status-badge">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Fatima Akter</span></td>
+                                <td>Class 7</td>
+                                <td>MD-1018</td>
+                                <td><span class="status-badge">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Mohammad Hasan</span></td>
+                                <td>Class 6</td>
+                                <td>MD-1009</td>
+                                <td><span class="status-badge">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Sadia Noor</span></td>
+                                <td>Class 5</td>
+                                <td>MD-1002</td>
+                                <td><span class="status-badge">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="teachers">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Our educators</span>
+                        <h2>Teachers</h2>
+                    </div>
+                    <a class="panel-link" href="#teacher-records">View teacher list <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="teacher-list" id="teacher-records">
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Maulana Karim</strong>
+                            <span>Arabic · Class 8</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Zainab Akter</strong>
+                            <span>Bangla · Class 7</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Ustadh Ibrahim</strong>
+                            <span>Quran · Class 6</span>
+                        </div>
+                        <span class="teacher-status teacher-away"><span></span>In class</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Shahana Noor</strong>
+                            <span>Mathematics · Class 5</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="exams">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Academic progress</span>
+                        <h2>Exam results</h2>
+                    </div>
+                    <a class="panel-link" href="#result-list">View all results <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="exam-highlight">
+                    <span class="exam-symbol" aria-hidden="true">A</span>
+                    <div>
+                        <strong>Midterm examination</strong>
+                        <span>Class 8 · 32 students</span>
+                    </div>
+                    <span class="result-average">82%<small>average</small></span>
+                </div>
+                <div class="result-list" id="result-list">
+                    <div class="result-row">
+                        <span>Quran &amp; Tajweed</span>
+                        <strong>91%</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Arabic</span>
+                        <strong>84%</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Bangla</span>
+                        <strong>78%</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Mathematics</span>
+                        <strong>75%</strong>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="attendance">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Daily check-in</span>
+                        <h2>Attendance</h2>
+                    </div>
+                    <a class="panel-link" href="#attendance-list">Attendance records <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="attendance-total">
+                    <div>
+                        <strong>94.2%</strong>
+                        <span>Overall attendance today</span>
+                    </div>
+                    <span class="attendance-date">Today</span>
+                </div>
+                <div class="attendance-list" id="attendance-list">
+                    <div class="attendance-row">
+                        <span>Class 8</span>
+                        <strong>96%</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Class 7</span>
+                        <strong>93%</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Class 6</span>
+                        <strong>97%</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Class 5</span>
+                        <strong>91%</strong>
+                    </div>
+                </div>
+                <p class="attendance-footnote"><span></span> 234 present <span class="footnote-divider">·</span> 14 absent</p>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 SoftBD Solutions</p>
+        <p>All rights reserved</p>
+    </footer>
 </body>
 </html>
