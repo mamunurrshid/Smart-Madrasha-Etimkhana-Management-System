@@ -1,0 +1,490 @@
+.dashboard-main {
+    width: min(1280px, calc(100% - 40px));
+    min-height: auto;
+    margin: 32px auto;
+    padding: clamp(20px, 3vw, 36px);
+}
+
+.dashboard-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 26px;
+}
+
+.dashboard-intro .hero-label {
+    margin-bottom: 12px;
+}
+
+.dashboard-intro h1 {
+    margin: 0 0 8px;
+    color: var(--primary-dark);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.15;
+}
+
+.dashboard-intro p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.academic-year {
+    min-width: 150px;
+    padding: 14px 18px;
+    display: grid;
+    gap: 4px;
+    border: 1px solid #e2e8e4;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.academic-year span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.academic-year strong {
+    color: var(--primary-dark);
+    font-size: 20px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.summary-card {
+    min-height: 128px;
+    padding: 20px;
+    border: 1px solid #e7ece8;
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.045);
+}
+
+.summary-card p {
+    margin: 1px 0 7px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.summary-card strong {
+    display: block;
+    color: #17271c;
+    font-size: 27px;
+    line-height: 1.1;
+}
+
+.summary-note {
+    display: block;
+    margin-top: 7px;
+    color: #829087;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dashboard-panel {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e7ece8;
+    border-radius: 15px;
+    background: var(--surface);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.panel-heading {
+    min-height: 48px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.panel-eyebrow {
+    display: block;
+    margin-bottom: 4px;
+    color: #829087;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.panel-heading h2 {
+    margin: 0;
+    color: var(--primary-dark);
+    font-size: 21px;
+}
+
+.panel-link {
+    flex: 0 0 auto;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.panel-link:hover,
+.panel-link:focus-visible {
+    color: var(--primary-dark);
+    text-decoration: underline;
+    outline: none;
+}
+
+.panel-link span {
+    margin-left: 3px;
+    font-size: 15px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.dashboard-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.dashboard-panel th {
+    padding: 11px 9px;
+    color: #829087;
+    background: #f8faf8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dashboard-panel th:first-child {
+    border-radius: 7px 0 0 7px;
+}
+
+.dashboard-panel th:last-child {
+    border-radius: 0 7px 7px 0;
+}
+
+.dashboard-panel td {
+    padding: 13px 9px;
+    border-bottom: 1px solid #edf1ee;
+    color: #58665c;
+    font-size: 12px;
+}
+
+.dashboard-panel tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.person-name {
+    color: #25352a;
+    font-weight: 700;
+}
+
+.status-badge {
+    padding: 5px 8px;
+    border-radius: 999px;
+    color: #166534;
+    background: #dcfce7;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.teacher-list {
+    display: grid;
+}
+
+.teacher-row {
+    min-height: 67px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.teacher-row:last-child {
+    border-bottom: 0;
+}
+
+.teacher-details {
+    min-width: 0;
+    display: grid;
+    gap: 4px;
+}
+
+.teacher-details strong {
+    overflow: hidden;
+    color: #25352a;
+    font-size: 13px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.teacher-details > span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.teacher-status {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #4b7458;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.teacher-status > span,
+.attendance-footnote > span:first-child {
+    width: 7px;
+    height: 7px;
+    display: inline-block;
+    border-radius: 50%;
+    background: #22a35a;
+}
+
+.teacher-away {
+    color: #a16207;
+}
+
+.teacher-away > span {
+    background: #eab308;
+}
+
+.exam-highlight {
+    min-height: 78px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e8eee8;
+    border-radius: 11px;
+    background: #f8faf8;
+}
+
+.exam-symbol {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    color: #a16207;
+    background: #fef3c7;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.exam-highlight > div {
+    min-width: 0;
+    display: grid;
+    gap: 5px;
+}
+
+.exam-highlight > div strong {
+    color: #25352a;
+    font-size: 13px;
+}
+
+.exam-highlight > div span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.result-average {
+    margin-left: auto;
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 800;
+    text-align: right;
+}
+
+.result-average small {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.result-list,
+.attendance-list {
+    display: grid;
+    gap: 17px;
+    margin-top: 20px;
+}
+
+.result-row,
+.attendance-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.result-row > span,
+.attendance-row > span {
+    overflow: hidden;
+    color: #58665c;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.result-row > strong,
+.attendance-row > strong {
+    flex: 0 0 auto;
+    color: #34443a;
+    font-size: 12px;
+    text-align: right;
+}
+
+.attendance-total {
+    padding: 15px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-radius: 11px;
+    background: #eef8f1;
+}
+
+.attendance-total > div {
+    display: grid;
+    gap: 5px;
+}
+
+.attendance-total strong {
+    color: var(--primary-dark);
+    font-size: 28px;
+}
+
+.attendance-total > div span {
+    color: #607066;
+    font-size: 11px;
+}
+
+.attendance-date {
+    padding: 6px 9px;
+    border: 1px solid #d6e8da;
+    border-radius: 999px;
+    color: var(--primary-dark);
+    background: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.attendance-list {
+    gap: 15px;
+    margin-top: 19px;
+}
+
+.attendance-footnote {
+    margin: 18px 0 0;
+    color: #58665c;
+    font-size: 11px;
+}
+
+.attendance-footnote > span:first-child {
+    margin-right: 5px;
+}
+
+.footnote-divider {
+    margin: 0 5px;
+    color: #a0aaa3;
+}
+
+@media (max-width: 1000px) {
+    .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-grid {
+        gap: 16px;
+    }
+
+    .dashboard-panel {
+        padding: 19px;
+    }
+}
+
+@media (max-width: 760px) {
+    .dashboard-main {
+        width: min(100% - 24px, 620px);
+        margin: 18px auto;
+        padding: 20px 16px;
+    }
+
+    .dashboard-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .academic-year {
+        min-width: 0;
+        width: 100%;
+        padding: 11px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .academic-year strong {
+        font-size: 17px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .summary-grid {
+        gap: 10px;
+    }
+
+    .summary-card {
+        min-height: 112px;
+        padding: 14px 12px;
+    }
+
+    .summary-card p {
+        font-size: 11px;
+    }
+
+    .summary-card strong {
+        font-size: 23px;
+    }
+
+    .summary-note {
+        font-size: 10px;
+    }
+
+    .dashboard-panel {
+        padding: 16px 13px;
+    }
+
+    .panel-heading h2 {
+        font-size: 19px;
+    }
+
+    .panel-link {
+        max-width: 118px;
+        font-size: 11px;
+        text-align: right;
+    }
+}
