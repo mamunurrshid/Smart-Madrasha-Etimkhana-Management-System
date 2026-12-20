@@ -68,6 +68,11 @@ body {
     outline: none;
 }
 
+.header nav a[aria-current="page"] {
+    color: var(--primary-dark);
+    background: #eef8f1;
+}
+
 .header-login,
 .header-register {
     min-width: 82px;

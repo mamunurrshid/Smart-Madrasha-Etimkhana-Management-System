@@ -3,9 +3,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Etimkhana resident, caregiver, health, and daily care overview.">
+    <title>Etimkhana Dashboard | Smart Madrasha Management</title>
+    <link rel="stylesheet" href="homePage.css">
+    <link rel="stylesheet" href="madrasha.css">
 </head>
 <body>
-    <h1>info of etimkhana</h1>
+    <header class="header">
+        <h2>Smart Madrasha Management</h2>
+        <nav aria-label="Main navigation">
+            <a href="./index.html">Home</a>
+            <a href="./madrasha.html">Madrasha</a>
+            <a href="./etimkhana.html" aria-current="page">Etimkhana</a>
+        </nav>
+        <a class="header-login" href="./login.html">Login</a>
+        <a class="header-register" href="./register.html">Register</a>
+    </header>
+    <main class="main dashboard-main">
+        <section class="dashboard-intro" aria-labelledby="dashboard-title">
+            <div>
+                <span class="hero-label">Etimkhana overview</span>
+                <h1 id="dashboard-title">Assalamu Alaikum</h1>
+                <p>A complete view of residents, caregivers, health records, and daily care.</p>
+            </div>
+            <div class="academic-year">
+                <span>Reporting month</span>
+                <strong>December 2026</strong>
+            </div>
+        </section>
+
+        <section class="summary-grid" aria-label="Etimkhana summary">
+            <article class="summary-card">
+                <div>
+                    <p>Total residents</p>
+                    <strong>86</strong>
+                    <span class="summary-note">Across 6 residential rooms</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Caregiver staff</p>
+                    <strong>12</strong>
+                    <span class="summary-note">10 caregivers · 2 supervisors</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Today's presence</p>
+                    <strong>96.5%</strong>
+                    <span class="summary-note">83 of 86 residents present</span>
+                </div>
+            </article>
+            <article class="summary-card">
+                <div>
+                    <p>Active support needs</p>
+                    <strong>14</strong>
+                    <span class="summary-note">Education, health &amp; family care</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="dashboard-grid" aria-label="Etimkhana records">
+            <article class="dashboard-panel" id="residents">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Residential community</span>
+                        <h2>Residents</h2>
+                    </div>
+                    <a class="panel-link" href="#resident-records">View resident list <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="table-scroll" id="resident-records">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Resident</th>
+                                <th scope="col">Age</th>
+                                <th scope="col">Resident ID</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="person-name">Rahim Uddin</span></td>
+                                <td>12 years</td>
+                                <td>ET-2084</td>
+                                <td><span class="status-badge">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Mariam Khatun</span></td>
+                                <td>10 years</td>
+                                <td>ET-2078</td>
+                                <td><span class="status-badge">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Nabil Hasan</span></td>
+                                <td>14 years</td>
+                                <td>ET-2069</td>
+                                <td><span class="status-badge">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="person-name">Ayesha Siddika</span></td>
+                                <td>11 years</td>
+                                <td>ET-2052</td>
+                                <td><span class="status-badge">Present</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="caregivers">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Care team</span>
+                        <h2>Caregivers</h2>
+                    </div>
+                    <a class="panel-link" href="#caregiver-records">View caregiver list <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="teacher-list" id="caregiver-records">
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Sharmin Akter</strong>
+                            <span>Supervisor · Wing A</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Habibur Rahman</strong>
+                            <span>Caregiver · Wing B</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Nusrat Jahan</strong>
+                            <span>Health assistant · Clinic</span>
+                        </div>
+                        <span class="teacher-status teacher-away"><span></span>In clinic</span>
+                    </div>
+                    <div class="teacher-row">
+                        <div class="teacher-details">
+                            <strong>Mahmudul Islam</strong>
+                            <span>Caregiver · Wing C</span>
+                        </div>
+                        <span class="teacher-status"><span></span>On duty</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="health">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Health and wellbeing</span>
+                        <h2>Health records</h2>
+                    </div>
+                    <a class="panel-link" href="#health-list">View all records <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="exam-highlight">
+                    <span class="exam-symbol" aria-hidden="true">+</span>
+                    <div>
+                        <strong>Monthly health check</strong>
+                        <span>December · 86 residents</span>
+                    </div>
+                    <span class="result-average">92%<small>completed</small></span>
+                </div>
+                <div class="result-list" id="health-list">
+                    <div class="result-row">
+                        <span>General checkups</span>
+                        <strong>79</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Vaccination records</span>
+                        <strong>84</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Follow-up visits</span>
+                        <strong>7</strong>
+                    </div>
+                    <div class="result-row">
+                        <span>Medicine delivered today</span>
+                        <strong>12</strong>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dashboard-panel" id="daily-care">
+                <div class="panel-heading">
+                    <div>
+                        <span class="panel-eyebrow">Today's routine</span>
+                        <h2>Daily care</h2>
+                    </div>
+                    <a class="panel-link" href="#care-list">Care records <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="attendance-total">
+                    <div>
+                        <strong>96.5%</strong>
+                        <span>Overall presence today</span>
+                    </div>
+                    <span class="attendance-date">Today</span>
+                </div>
+                <div class="attendance-list" id="care-list">
+                    <div class="attendance-row">
+                        <span>Breakfast served</span>
+                        <strong>84</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Lunch served</span>
+                        <strong>82</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Study support</span>
+                        <strong>68</strong>
+                    </div>
+                    <div class="attendance-row">
+                        <span>Recreation activity</span>
+                        <strong>75</strong>
+                    </div>
+                </div>
+                <p class="attendance-footnote"><span></span> 83 present <span class="footnote-divider">·</span> 3 on approved leave</p>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 SoftBD Solutions</p>
+        <p>All rights reserved</p>
+    </footer>
 </body>
 </html>
